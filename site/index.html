@@ -18,7 +18,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rohan Nandasena","jobTitle":"Fashion model","url":"https://rohannandasena.com/","image":"https://rohannandasena.com/img/hero.jpg","email":"mailto:rohannandasena094@gmail.com","telephone":"+94788806575","address":{"@type":"PostalAddress","addressLocality":"Colombo","addressCountry":"LK"},"knowsLanguage":["si","en","ta"],"height":"183 cm","sameAs":["https://www.instagram.com/rohan.nandasena/"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Rohan Nandasena","jobTitle":"Fashion model","url":"https://rohannandasena.com/","image":"https://rohannandasena.com/img/hero.jpg","email":"mailto:rohannandasena094@gmail.com","telephone":"+94788806575","address":{"@type":"PostalAddress","addressLocality":"Colombo","addressCountry":"LK"},"knowsLanguage":["si","en","ta"],"height":"183 cm","sameAs":["https://www.instagram.com/rohan.nandasena/","https://www.facebook.com/profile.php?id=61595520119945"]}</script>
 <style>
 :root{--bg:#141211;--bg2:#1c1917;--paper:#EFE8DD;--ink:#F3ECE2;--ink2:#171413;--soft:#A79D94;--soft2:#6E655E;--line:rgb(243 236 226 / .14);--gold:#C9A46A;--ease:cubic-bezier(.2,.7,.2,1);color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -134,9 +134,14 @@ nav a:hover{color:var(--ink)}nav a:hover::after{transform:scaleX(1)}
 .rate p{margin:6px 0 30px;color:var(--soft2);font-size:14px}
 .rate small{font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft2)}
 .rate b{display:block;font:500 clamp(34px,3.4vw,46px)/1 "Cormorant Garamond",serif;margin-top:6px}
-.collab{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:start;margin-top:40px}
-.collab h3{font:italic 400 30px/1.1 "Cormorant Garamond",serif;margin:0;color:#8A6A3A;white-space:nowrap}
-.collab p{margin:0;max-width:72ch;color:var(--soft2)}
+.collab{display:grid;grid-template-columns:auto 1fr;gap:28px;align-items:center;margin-top:24px;padding:34px 36px;background:#171413;color:#F3ECE2;border-radius:4px;position:relative;overflow:hidden}
+.collab::before{content:"";position:absolute;width:380px;height:380px;right:-120px;top:-160px;border-radius:50%;background:radial-gradient(circle,rgb(201 164 106 / .28),transparent 65%)}
+.collab > *{position:relative}
+.collab .tag{display:inline-block;font:600 10px/1 "Manrope",sans-serif;letter-spacing:.28em;text-transform:uppercase;color:#171413;background:#C9A46A;padding:7px 12px;border-radius:999px;margin-bottom:14px}
+.collab h3{font:italic 400 clamp(32px,3.4vw,44px)/1.05 "Cormorant Garamond",serif;margin:0;color:#E9D6A8;white-space:nowrap}
+.collab p{margin:0;max-width:72ch;color:#D9CFC3;font-size:16px}
+.collab .cb{display:inline-flex;margin-top:18px;font:600 11px/1 "Manrope",sans-serif;letter-spacing:.22em;text-transform:uppercase;padding:13px 20px;border:1px solid rgb(233 214 168 / .5);border-radius:999px;color:#E9D6A8;transition:background-color .3s,color .3s}
+.collab .cb:hover{background:#E9D6A8;color:#171413}
 @media(max-width:860px){.rates{grid-template-columns:1fr}.collab{grid-template-columns:1fr;gap:10px}}
 
 /* contact */
@@ -262,7 +267,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <div class="rate"><h3>Full-day shoot</h3><p>Up to 8 hours</p><small>From</small><b>LKR 3,500</b></div>
   <div class="rate"><h3>Reel or short video</h3><p>Per video</p><small>From</small><b>LKR 1,000</b></div>
  </div>
- <div class="collab rv"><h3>Free collaborations</h3><p>Open to free collaboration shoots with photographers, designers and brands. The collaborator covers my travel, plus meals on longer shoots. In return I receive the edited photos and a credit tag.</p></div>
+ <div class="collab rv"><div><span class="tag">Open now</span><h3>Free collaborations</h3></div><div><p>Open to free collaboration shoots with photographers, designers and brands. The collaborator covers my travel, plus meals on longer shoots. In return I receive the edited photos and a credit tag.</p><a class="cb" href="https://wa.me/94788806575?text=Hi%20Rohan%2C%20I%27d%20like%20to%20discuss%20a%20collaboration%20shoot." target="_blank" rel="noopener">Plan a collaboration →</a></div></div>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
@@ -271,7 +276,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
  <div class="cgrid rv">
   <div><p class="lbl">Phone / WhatsApp</p><a href="tel:+94788806575">+94 78 880 6575</a></div>
   <div><p class="lbl">Instagram</p><a href="https://www.instagram.com/rohan.nandasena/" target="_blank" rel="noopener">@rohan.nandasena</a></div>
-  <div><p class="lbl">Facebook</p><span>Rohan Nandasena</span></div>
+  <div><p class="lbl">Facebook</p><a href="https://www.facebook.com/profile.php?id=61595520119945" target="_blank" rel="noopener">Rohan Nandasena</a></div>
   <div><p class="lbl">Based in</p><span>Colombo, Sri Lanka</span></div>
  </div>
  <div class="cta rv">
